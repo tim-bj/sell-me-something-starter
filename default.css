@@ -1,0 +1,20 @@
+
+/* Set up colour palette and fonts using variables */
+
+:root {
+  --primary: #ffffff;
+  --onprimary:#ffffff;
+  --secondary: #238080;
+  --onsecondary:#ffffff;
+  --tertiary:#5f83e9;
+  --ontertiary: #ffffff;
+  --page:#FCF8F8;
+  --onpage:#FCF8F8;
+  --detail: #ffffff;
+  --detail2: #ffffff;
+
+  --body-font: 1rem Verdana, sans-serif;
+  --header-font: lighter 3rem 'Luckiest Guy', cursive;
+  --title-font: lighter 2rem 'Luckiest Guy', cursive;
+  --quote-font: lighter 1.5rem 'Luckiest Guy', cursive;
+}
